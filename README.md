@@ -164,4 +164,22 @@ The programming concepts demonstrated throughout these projects provide a founda
 3. Navigate to the desired project directory.
 4. Execute the corresponding Python script.
 
-Projects using Tkinter require a Python installation with Tkinter support and
+Projects using Tkinter require a Python installation with Tkinter support and a graphical desktop environment.
+
+The Employee Management System requires its associated class modules to remain in the same directory.
+
+## Ongoing Development
+
+This repository documents my academic programming experience and continued technical development. Original coursework is being revisited to improve documentation, code readability, error handling, security, and overall application reliability.
+
+## About Me
+
+I hold an Associate of Applied Science in Cybersecurity and am currently pursuing a bachelor's degree in Information Technology.
+
+My professional background includes risk analysis, fraud monitoring, regulatory compliance, financial data analysis, and legal administration.
+
+My technical interests include cybersecurity, digital forensics, investigative data analysis, information systems, and IT automation.
+
+This portfolio demonstrates my commitment to continuous learning and the practical application of technical concepts.
+
+**Author:** Sabel Daugherty
